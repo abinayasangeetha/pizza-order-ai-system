@@ -314,13 +314,16 @@ Show History
 
 # 📸 Screenshots
 
-> Add screenshots of:
->
-> - Streamlit Dashboard
-> - Chat Interface
-> - Structured JSON Output
-> - Order History
-> - Checkout Confirmation
+<img width="1902" height="882" alt="image" src="https://github.com/user-attachments/assets/d1233103-d70b-4458-8a96-ac22132bdd04" />
+
+
+<img width="1910" height="687" alt="image" src="https://github.com/user-attachments/assets/2edc4e87-924d-44c4-a51a-06119a3dc5ea" />
+
+
+<img width="1673" height="648" alt="image" src="https://github.com/user-attachments/assets/c5d8cff1-3452-4e77-9131-25c8a90f333b" />
+
+
+
 
 ---
 
